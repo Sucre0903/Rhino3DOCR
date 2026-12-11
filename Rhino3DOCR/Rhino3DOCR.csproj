@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <TargetExt>.rhp</TargetExt>
+    <AssemblyName>Rhino3DOCRYak</AssemblyName>
+    <AssemblyTitle>Rhino 3D OCR</AssemblyTitle>
+    <Product>Rhino 3D OCR</Product>
+    <Company>Rhino 3D OCR</Company>
+    <Description>Rhino 8 离线文字几何识别。OCR 识别并写回中英文，OCRFind 查找并定位已写回的文字。</Description>
+    <Version>0.8.3</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="RhinoCommon" Version="8.0.23304.9001" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <EmbeddedResource Include="Assets/Rhino3DOCR.ico" LogicalName="Rhino3DOCR.ico" />
+    <None Update="Assets/Rhino3DOCRYak.rui" CopyToOutputDirectory="PreserveNewest" TargetPath="Rhino3DOCRYak.rui" />
+    <None Update="Bridge/*.py" CopyToOutputDirectory="PreserveNewest" TargetPath="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,16 @@
+name: rhino3docr
+version: 0.8.3
+authors:
+  - Rhino 3D OCR
+description: |-
+  Rhino 8（Windows x64）离线中英文文字几何识别与查找。
+  OCR：选择模型中的文字几何，识别、核对后写入物件属性，或创建可编辑的 Rhino 文字。
+  OCRFind：查找已写回的文字，在视口高亮并定位结果。
+  从「3D OCR」工具栏也可启动。包内含 OCR 运行时和模型。
+keywords:
+  - ocr
+  - text
+  - geometry
+  - 文字识别
+  - 离线
+icon: icon.png

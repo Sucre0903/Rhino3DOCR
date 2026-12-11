@@ -1,0 +1,20 @@
+Rhino 3D OCR 0.8.3 · Rhino 8 / Windows x64
+2026-12-11 · 命令与安装信息更新
+
+安装或升级
+保存模型并关闭所有 Rhino 窗口。在 PowerShell 执行下方命令。若安装包不在「下载」，将最后一个路径改成实际位置。
+
+& "$env:ProgramFiles\Rhino 8\System\Yak.exe" install "$env:USERPROFILE\Downloads\rhino3docr-0.8.3-rh8_0-win.yak"
+
+Yak 显示成功后打开 Rhino。使用「3D OCR」工具栏，或在命令栏输入：
+  OCR       识别选中的文字几何。核对后可写入物件属性或生成 Rhino 文字。
+  OCRFind   搜索已写回的文字，并在视口高亮和定位。
+如需显示工具栏，从「窗口 → 工具栏」选「3D OCR」。
+
+快速核对
+输入 OCR 后按 F2，确认显示「插件 0.8.3」，按 Esc 可退出选择。用原测试模型各运行一次识别和查找。
+已保存的 OCR 属性和文字可在新版继续使用。诊断可查看 F2，或运行安装目录内的 engine\Check.cmd。
+
+软件包详情
+Rhino 8 直接安装本地包时，「已安装」中的作者、描述和图标可能为空。要查看包内资料，打开「选项 → 高级」，找到 Rhino.Options.PackageManager.Sources，在现有值后用英文分号追加 .yak 所在文件夹的完整路径，然后重开 PackageManager。安装和使用 OCR 时可以沿用原设置。
+卸载可在 PackageManager 的「已安装」页选 rhino3docr，点「卸载」，然后重启 Rhino。

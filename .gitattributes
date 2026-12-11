@@ -1,0 +1,2 @@
+# Preserve the imported source snapshot bytes across platforms.
+* -text

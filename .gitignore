@@ -1,0 +1,35 @@
+# IDE and local build output
+.vs/
+.idea/
+.vscode/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Distribution and local dependencies
+*.yak
+*.rhp
+*.dll
+*.pdb
+/engine/
+/runtime/
+/models/
+/wheelhouse/
+/stage/
+/staging/
+/dist/
+/build/
+/artifacts/
+/release-assets/
+# Local confidential or temporary files
+.env
+.env.*
+*.log
+/PRIVATE/
+/local/
+# Preserve the checked-in baseline ZIP, RUI, ICO and test fixtures.
