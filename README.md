@@ -1,4 +1,4 @@
-![Rhino 3D OCR — 几何识文](assets/cover.png)
+![Rhino 3D OCR — 几何识文](Rhino3DOCR/Assets/cover.png)
 
 <div align="center">
 
