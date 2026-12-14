@@ -9,7 +9,7 @@
 
 Rhino 8 · Windows x64 · Chinese & English · Offline OCR
 
-[**Download**](https://github.com/Sucre0903/Rhino3DOCR/releases/latest) · [Showcase](#showcase) · [Installation](#installation) · [中文指南](#中文指南) · [Issues](https://github.com/Sucre0903/Rhino3DOCR/issues)
+[**Download**](https://github.com/Sucre0903/Rhino3DOCR/releases/latest) · [Showcase](#showcase) · [Quick Experience](#quick-experience--快速体验) · [Installation](#installation) · [中文指南](#中文指南) · [Issues](https://github.com/Sucre0903/Rhino3DOCR/issues)
 
 </div>
 
@@ -46,6 +46,27 @@ Search previously saved OCR text with `OCRFind`, highlight matching geometry, an
 ![OCRFind search results and highlighted matching geometry](Rhino3DOCR/Assets/showcase/ocr-search.png)
 
 *All three images are based on actual Rhino screenshots, with presentation margins and headings added.*
+
+## Quick Experience · 快速体验
+
+**From geometry to searchable information — in one Rhino model.**
+
+Start with a dedicated example model and experience the complete OCR workflow before working on your own design files.
+
+[**Download the Quick Experience model (.3dm)**](https://github.com/Sucre0903/Rhino3DOCR/raw/main/examples/Rhino3DOCR-QuickExperience.3dm)
+
+Install Rhino 3D OCR first ([Installation](#installation)), then open the downloaded model in Rhino 8 on Windows.
+
+| Step | Try it in Rhino |
+| :--- | :--- |
+| **01 — Recognize · 识别** | Run `OCR` and select the intended text geometry in the example. |
+| **02 — Review · 核对** | Inspect the recognized text, grouping, orientation and character correspondence. Correct the result if necessary. |
+| **03 — Write back · 写回** | Enable property write-back and confirm. Inspect the saved text in the object's properties; optionally try creating native Rhino text. |
+| **04 — Find · 查找** | Run `OCRFind`, enter a keyword from the text you have just written back, and locate the matching geometry in the viewport. |
+
+**快速上手：** 安装插件后打开示例模型，依次体验文字识别、结果核对、物件属性写回及关键词查找定位。可进一步尝试生成可编辑的 Rhino 原生文字。
+
+*Tip / 提示：Save a working copy of the model before experimenting, so you can return to the original example at any time. 建议另存副本进行体验，保留原始示例。*
 
 ## Features
 
@@ -105,6 +126,8 @@ The same procedure supports upgrading from version 0.8.2. Test on a copy of an i
 
 ### Quick start
 
+New to the plugin? Start with the [Quick Experience model](#quick-experience--快速体验).
+
 - Run `OCR`, select the text geometry, and review the recognition results.
 - Choose property write-back or native Rhino text creation, then confirm.
 - Run `OCRFind` to search saved properties and locate matching objects.
@@ -134,6 +157,8 @@ The current interface and diagnostic messages are primarily in Chinese.
 | 离线识别 | Yak 已包含 OCR 运行时及模型，无需单独安装 OCR 环境。 |
 
 ### 安装与使用
+
+首次使用推荐下载 [快速体验模型](#quick-experience--快速体验)，按四步指引体验插件核心功能。
 
 1. 从 [Releases](https://github.com/Sucre0903/Rhino3DOCR/releases/latest) 下载 `.yak` 安装包。
 2. 关闭 Rhino，按照上方 [安装命令](#install-or-upgrade) 在 PowerShell 中执行安装或升级。
