@@ -1,3 +1,5 @@
+
+
 ![Rhino 3D OCR — 几何识文](Rhino3DOCR/Assets/cover.png)
 
 <div align="center">
@@ -51,13 +53,10 @@ Search previously saved OCR text with `OCRFind`, highlight matching geometry, an
 
 **From Geometry to Information.**
 
-See Rhino 3D OCR in action — from recognizing text-shaped geometry to writing back information and locating matching objects.
+See Rhino 3D OCR in action.
 
-![Rhino 3D OCR Product Preview](Rhino3DOCR/Assets/demo/Rhino3DOCR-Preview.gif)
+https://github.com/user-attachments/assets/bfc9cc04-f11a-41f7-a127-3d4cb0e35ca4
 
-[![Watch the Full Demo](Rhino3DOCR/Assets/demo/Rhino3DOCR-Demo-Poster.jpg)](Rhino3DOCR/Assets/demo/Rhino3DOCR-Demo.mp4)
-
-[**Watch Full Demo · 完整演示视频 (MP4)**](Rhino3DOCR/Assets/demo/Rhino3DOCR-Demo.mp4)
 
 ## Quick Experience · 快速体验
 
