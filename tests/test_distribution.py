@@ -20,7 +20,7 @@ class NativeEntryTests(unittest.TestCase):
     def setUp(self):
         scratch = TemporaryDirectory(prefix="Rhino OCR 中文 & ")
         self.addCleanup(scratch.cleanup)
-        root = Path(scratch.name)
+        root = Path(scratch.name).resolve()
         self.plugin = root / "Yak Package"
         shutil.copytree(PROJECT / "Bridge", self.plugin)
         self.code = self.plugin / "engine"
